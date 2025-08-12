@@ -1,0 +1,729 @@
+<header>
+    <div class="container header-container">
+        <div class="logo">
+            <div class="logo-img">
+                <img src="IMG-20240909-WA0003.jpg" alt="">
+                <!-- Tooth icon as SVG -->
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#4A90E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <!-- <path d="M12 2a4 4 0 0 1 4 4c0 1.5-.5 3-2 4l-2 2H8l-2-2c-1.5-1-2-2.5-2-4a4 4 0 0 1 4-4h4z"/>
+                    <path d="M8 14v3a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-3"/> -->
+                </svg>
+            </div>
+            
+        </div>
+        
+        <div class="mobile-toggle">☰</div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="Testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<br><br><br><br><br><br>
+
+
+
+        <div class="about-content" style="margin: 30px;">
+            <div class="about-text">
+                <h3 class="about-subtitle">Our Story</h3>
+                <p>Founded in 2010 by Dr. Emma Wilson, Bright Smile Dental began with a simple vision: to transform the dental experience from one of anxiety to one of comfort and confidence. What started as a small practice with just two treatment rooms has grown into a state-of-the-art facility serving thousands of patients across the region.</p>
+                
+                <h3 class="about-subtitle">Our Philosophy</h3>
+                <p>At Bright Smile Dental, we believe that exceptional dental care goes beyond technical expertise—it's about caring for the whole person. We understand that each smile is unique, and so is each patient's journey to optimal oral health. That's why we take the time to listen, educate, and collaborate with you on personalized treatment plans that fit your lifestyle and goals.</p>
+                
+                <h3 class="about-subtitle">Our Team</h3>
+                <p>Our team of dental professionals combines decades of experience with continuous education in the latest techniques and technologies. From our friendly front desk staff to our gentle hygienists and skilled dentists, every member of our team is committed to making your visit comfortable, efficient, and even enjoyable.</p>
+                
+                <h3 class="about-subtitle">Our Commitment</h3>
+                <p>We're committed to accessible, comprehensive dental care for patients of all ages. Whether you're visiting for a routine cleaning, cosmetic enhancement, or complex restoration, we bring the same level of dedication and excellence to every procedure. Your trust is our greatest achievement, and we work hard to earn it every day.</p>
+                
+                <div class="about-cta">
+                    <a href="#services" class="btn">Explore Our Services</a>
+                    <a href="#testimonials" class="btn btn-outline">Read Patient Stories</a>
+                </div>
+            </div>
+            <div class="about-image-container">
+                <div class="about-image main-image">
+                    <img src="dentalclinic3.jpeg" alt="zaynix Dental Team">
+                </div>
+                <div class="about-image-grid">
+                    <div class="about-image small-image">
+                        <img src="dentalclinic4.jpeg" alt="Modern Dental Equipment">
+                    </div>
+                    <div class="about-image small-image">
+                        <img src="dentalclinic5.jpeg" alt="Comfortable Waiting Area" style="height: 500; width: 500;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="about-stats">
+            <div class="stat-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10,000+</div>
+                <div class="stat-label">Satisfied Patients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">7</div>
+                <div class="stat-label">Dental Specialists</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">99%</div>
+                <div class="stat-label">Patient Satisfaction</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CSS for the About section -->
+<style>
+    /* Base styles for the section */
+    .section {
+        padding: 5rem 0;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+
+    /* Section title styling */
+    .section-title {
+        text-align: center;
+        margin-bottom: 3rem;
+        position: relative;
+        font-weight: 600;
+        line-height: 1.3;
+        color: #333333;
+    }
+
+    .section-title:after {
+        content: '';
+        display: block;
+        width: 60px;
+        height: 4px;
+        background-color: #4A90E2; /* Primary color */
+        margin: 1rem auto;
+    }
+
+    /* About section specific styles */
+    .about {
+        background-color: #F7F9FC; /* Light background */
+    }
+
+    .about-content {
+        display: flex;
+        align-items: flex-start;
+        gap: 4rem;
+        margin-bottom: 4rem;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+
+    .about-subtitle {
+        color: #4A90E2;
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+    }
+
+    .about-text p {
+        margin-bottom: 1.5rem;
+        line-height: 1.7;
+        color: #4A4A4A; /* Text color */
+        font-size: 1.05rem;
+    }
+
+    .about-image-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+  /* Base Styles */
+  :root {
+    --primary: #4A90E2;
+    --primary-light: #C5DCFF;
+    --secondary: #2ECC71;
+    --dark: #333333;
+    --light: #F7F9FC;
+    --gray: #E0E0E0;
+    --text: #4A4A4A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    color: var(--text);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: var(--secondary);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    background-color: #27AE60;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--primary);
+    margin: 1rem auto;
+}
+
+/* Header */
+header {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.logo-text {
+    margin-left: 0.5rem;
+}
+
+.logo-text h1 {
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--primary);
+}
+
+.logo-text p {
+    font-size: 0.8rem;
+    margin: 0;
+    color: var(--text);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+nav a:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+}
+
+nav a:hover:after {
+    width: 100%;
+}
+
+.mobile-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('/api/placeholder/1600/900');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    margin-top: 70px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 1s 0.3s ease both;
+}
+
+.hero .btn {
+    animation: fadeInUp 1s 0.6s ease both;
+    font-size: 1.2rem;
+    padding: 1rem 2.5rem;
+}
+
+/* About Section */
+.about {
+    background-color: var(--light);
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Services Section */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.service-title {
+    font-size: 1.5rem;
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+/* Testimonials */
+.testimonials {
+    background-color: var(--primary-light);
+}
+
+.testimonial-slider {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.testimonial-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    margin: 1rem;
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.testimonial-text:before,
+.testimonial-text:after {
+    content: '"';
+    font-size: 2rem;
+    color: var(--primary);
+    position: absolute;
+}
+
+.testimonial-text:before {
+    top: -10px;
+    left: -15px;
+}
+
+.testimonial-text:after {
+    bottom: -30px;
+    right: -15px;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 3rem 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.footer-col h3 {
+    position: relative;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-col h3:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--secondary);
+}
+
+.footer-contact li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-contact span {
+    margin-right: 0.5rem;
+    color: var(--secondary);
+}
+
+.footer-hours li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    background-color: var(--secondary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    nav.active {
+        max-height: 300px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+
+    nav li {
+        margin: 0.5rem 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+
+    
+    .about-image {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .main-image {
+        margin-bottom: 1rem;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s ease;
+    }
+
+    .about-image:hover img {
+        transform: scale(1.03);
+    }
+
+    .about-image-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .about-cta {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    /* Button styling */
+    .btn {
+        display: inline-block;
+        padding: 0.8rem 2rem;
+        background-color: #2ECC71; /* Secondary color */
+        color: white;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .btn:hover {
+        background-color: #27AE60;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .btn-outline {
+        background-color: transparent;
+        color: #2ECC71;
+        border: 2px solid #2ECC71;
+        box-shadow: none;
+    }
+
+    .btn-outline:hover {
+        background-color: #2ECC71;
+        color: white;
+    }
+
+    /* Stats section */
+    .about-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        text-align: center;
+        margin-top: 4rem;
+    }
+
+    .stat-item {
+        padding: 2rem;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+    }
+
+    .stat-item:hover {
+        transform: translateY(-10px);
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #4A90E2;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+        color: #4A4A4A;
+        font-weight: 500;
+    }
+
+    /* Responsive design */
+    @media (max-width: 992px) {
+        .about-stats {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .about-content {
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .about-cta {
+            flex-direction: column;
+        }
+        
+        .about-image-container {
+            order: -1;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .about-stats {
+            grid-template-columns: 1fr;
+        }
+        
+        .about-image-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
